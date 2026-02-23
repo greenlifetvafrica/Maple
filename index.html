@@ -61,7 +61,7 @@
     }
     
     window.addEventListener('message', function(event) {
-        if (event.origin !== "https://greenlifetvafrica.framer.website/") return;
+        if (event.origin !== "https://greenlife.africa") return;
         
         if (event.data.type === 'setSessionData') {
             localStorage.setItem('sessionData', JSON.stringify(event.data.sessionData));

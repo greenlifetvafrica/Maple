@@ -4,24 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>Greenlife </title>
-    <meta name="description" content="Hi ">
+    <meta name="description" content="Maple House ">
     <link rel="manifest" href="manifest.json">
-    <link rel="icon" type="image/png" sizes="192x192" href="/green-/icon-192x192.png">
-    <link rel="icon" type="image/png" sizes="512x512" href="/green-/icon-512x512.png">
-    <link rel="apple-touch-icon" href="/green-/icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/maple/icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/maple/icon-512x512.png">
+    <link rel="apple-touch-icon" href="/maple/icon-192x192.png">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="theme-color" content="#000000">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="Greenlife ">
-    <meta property="og:title" content="Greenlife ">
-    <meta property="og:description" content="Greenlife Africa ">
-    <meta property="og:image" content="/green-/social-preview.png">
-    <meta property="og:url" content="https://greenlife.africa">
+    <meta property="og:title" content="Maple House ">
+    <meta property="og:description" content="Maple House">
+    <meta property="og:image" content="/maple/social-preview.png">
+    <meta property="og:url" content="https://maplehouse.framer.website/">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Greenlife ">
+    <meta name="twitter:title" content="Maple House ">
     <meta name="twitter:description" content="Greenlife Africa ">
-    <meta name="twitter:image" content="/green-/social-preview.png">
+    <meta name="twitter:image" content="/maple/social-preview.png">
     
     <style>
         body, html { 
@@ -51,17 +51,17 @@
     </style>
 </head>
 <body>
-    <iframe id="framerContent" src="https://greenlife.africa" allowfullscreen allow="geolocation; camera; microphone; storage-access"></iframe>
+    <iframe id="framerContent" src="https://maplehouse.framer.website" allowfullscreen allow="geolocation; camera; microphone; storage-access"></iframe>
     
     
     <script>
     function sendMessageToIframe(message) {
         const iframe = document.getElementById('framerContent');
-        iframe.contentWindow.postMessage(message, 'https://greenlife.africa');
+        iframe.contentWindow.postMessage(message, 'https://maplehouse.framer.website');
     }
     
     window.addEventListener('message', function(event) {
-        if (event.origin !== "https://greenlife.africa") return;
+        if (event.origin !== "https://maplehouse.framer.website") return;
         
         if (event.data.type === 'setSessionData') {
             localStorage.setItem('sessionData', JSON.stringify(event.data.sessionData));
@@ -98,7 +98,7 @@
 
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', function() {
-            navigator.serviceWorker.register('/green-/service-worker.js').then(function(registration) {
+            navigator.serviceWorker.register('/maple/service-worker.js').then(function(registration) {
                 // Registration successful
             }, function(err) {
                 // Registration failed

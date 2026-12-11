@@ -1,24 +1,30 @@
 {
-    "name": "Maple House ",
-    "short_name": "Maple ",
-    "description": "A thoughtfully restored retreat for slow mornings, trail days, and evenings around the fire. ",
-    "start_url": "/maple/",
-    "scope": "/maple/",
+    "name": "Maple House",
+    "short_name": "Maple",
+    "description": "A thoughtfully restored retreat for slow mornings, trail days, and evenings around the fire.",
+    "start_url": "./",
+    "scope": "./",
     "display": "standalone",
     "background_color": "#000000",
     "theme_color": "#000000",
     "icons": [
         {
-            "src": "/maple/icon-192x192.png",
+            "src": "./icon-192x192.png",
             "sizes": "192x192",
             "type": "image/png",
-            "purpose": "any maskable"
+            "purpose": "any"
         },
         {
-            "src": "/maple/icon-512x512.png",
+            "src": "./icon-512x512.png",
             "sizes": "512x512",
             "type": "image/png",
-            "purpose": "any maskable"
+            "purpose": "any"
+        },
+        {
+            "src": "./icon-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
         }
     ],
     "orientation": "portrait",
